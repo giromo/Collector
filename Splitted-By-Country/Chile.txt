@@ -1,16 +1,25 @@
-hysteria2://fb721937-6284-4892-9cbd-c3ba2cb66b4a@85.8.201.247:443?insecure=1&sni=cdn.mornismp.ru#%F0%9F%87%AE%F0%9F%87%B728%40exclavevpn
+vmess://eyJhZGQiOiIxNzAuMjM5Ljg2LjE3NiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1MzAwNWFjOC1lZWQxLTRlMzItODE4My03MTUyZTA5OTg3N2EiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvYXJraSIsInBjcyI6IiIsInBvcnQiOiI0MDcwOCIsInBzIjoiQ0wg8J+HqPCfh7EgfCBAUmF5ZGlrYWx4IHwgQ0NCMkQ4Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiIiLCJ2IjoiMiIsInZjbiI6IiJ9
+vmess://eyJ2IjoiMiIsInBzIjoiQ0wg8J+HqPCfh7EgfCBAUmF5ZGlrYWx4IHwgNDRBQkYyIiwiYWRkIjoiMTcwLjIzOS44Ni4xNzYiLCJwb3J0Ijo0MDcwOCwiaWQiOiI1MzAwNWFjOC1lZWQxLTRlMzItODE4My03MTUyZTA5OTg3N2EiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6Ii9hcmtpP1RFTEVHUkFNLS1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi0tVEVMRUdSQU0/ZWQ9MjA0OCIsInRscyI6IiIsInNuaSI6IiIsImFscG4iOiIiLCJmcCI6IiJ9
 vmess://eyJhZGQiOiIxNzAuMjM5Ljg2LjE3NiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1MzAwNWFjOC1lZWQxLTRlMzItODE4My03MTUyZTA5OTg3N2EiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvYXJraT9lZD0yMDQ4IiwicG9ydCI6NDA3MDgsInBzIjoiQ0wg8J+HqPCfh7EgfCBAUmF5ZGlrYWx4IHwgRDBBNTU5Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwibmFtZSI6IkNMIPCfh6jwn4exIHwgQFJheWRpa2FseCB8IEQwQTU1OSJ9
-vless://dda40179-f8b0-44a1-9926-bb64e7a767a7@170.64.154.27:20651?security=none&encryption=none&headerType=none&type=tcp#%F0%9F%87%A6%F0%9F%87%BA%20ProxyCloud%20DO
+vless://e4824193-4f54-453b-d037-88368e85ef0e@185.236.232.223:8880?mode=gun&security=none&encryption=none&type=grpc#%F0%9F%87%BA%F0%9F%87%B2%20ProxyCloud%20USA%20%F0%9F%91%91
+vless://976191fd-e929-467e-98b4-1349f58907d5@139.59.46.188:37548?security=none&encryption=none&headerType=none&type=tcp#%F0%9F%87%AE%F0%9F%87%B3%20ProxyCloud%20DO%202
+hysteria2://6345ee32-7b62-4584-902d-07cfe588a02e@213.165.32.210:8443?insecure=1&sni=se-213-165-32-210.sslip.io#%F0%9F%87%B8%F0%9F%87%AA29%40exclavevpn
+hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::10]:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%94%B715@oneclickvpnkeys
+vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2053?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=191.217.215.228&type=tcp#%F0%9F%9F%A212@oneclickvpnkeys
+vless://61757901-3818-46c7-8482-683fa7f6ba10@103.90.75.252:3001?security=none&amp;encryption=none&amp;headerType=none&amp;type=tcp#Netherlands%20Clodo%20Cloud
 vmess://ewogICJ2IjogIjIiLAogICJwcyI6ICIxeGloYnhjbCIsCiAgImFkZCI6ICIzMS43Ni4xMS44MyIsCiAgInBvcnQiOiAyMzMyNSwKICAiaWQiOiAiM2RmZjU0NGEtMzc5ZS00MWY5LTk1ZDktNGI5NWE4ZTQwMjZlIiwKICAic2N5IjogImF1dG8iLAogICJuZXQiOiAidGNwIiwKICAidGxzIjogIm5vbmUiLAogICJ0eXBlIjogIm5vbmUiCn0=
+vless://03fcc618-b93d-6796-6aed-8a38c975d581@216.106.187.170:443?encryption=none&fp=chrome&security=tls&sni=kuruish.org&type=tcp#%F0%9F%9A%A68@oneclickvpnkeys
+ss://YWVzLTI1Ni1nY206MTIzNDU2@0.1.2.3:0#📡电报频道:@clashv8
 ss://YWVzLTI1Ni1nY206MTIzNDU2@0.1.2.3:4#📡电报频道:@clashv8
+ss://YWVzLTI1Ni1nY206MTIzNDU2@0.4.3.6:1#📡电报频道:@clashv8
 ss://YWVzLTI1Ni1nY206MTIzNDU2@0.4.3.6:3#📡电报频道:@clashv8
-ss://YWVzLTI1Ni1nY206MTIzNDU2@1.9.6.3:0#📡电报频道:@clashv8
 ss://YWVzLTI1Ni1nY206MTIzNDU2@4.5.1.4:1#📡电报频道:@clashv8
+ss://YWVzLTI1Ni1nY206MTIzNDU2@4.6.1.4:0#📡电报频道:@clashv8
+ss://YWVzLTI1Ni1nY206MTIzNDU2@5.7.9.2:6#📡电报频道:@clashv8
+ss://YWVzLTI1Ni1nY206MTIzNDU2@7.2.0.8:1#📡电报频道:@clashv8
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.155.23:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=courses.nextjobopportunityandclaimyouridealrole.com#@i10VPN⁶
 trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@64.176.7.205:443?security=tls&sni=advanceyouremploymentskillsandcareerdevelopmenthub.com&fp=chrome&insecure=0&allowInsecure=0&type=tcp&headerType=none#🇨🇱227414 | ⚡️Telegram = t.me%2v2ray_configs_pools
-vless://109fe686-024c-48cf-8f74-6a8e938a0464@91.107.190.225:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=24c-48cf-8-de-d.vitaminp.ir&type=tcp#🐦34@oneclickvpnkeys
-vless://54e63e71-e69e-4955-ad51-20b8dcb23587@66.70.179.198:2053?encryption=none&fp=&pbk=M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU&security=reality&sid=d9706edfd06bbdd1&sni=www.google.com&type=tcp#🐦95@oneclickvpnkeys
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@167.17.64.42:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#🐦37@oneclickvpnkeys
-vless://726eaafe-2095-4542-b1cc-ad51f1f28964@cvetidamam.growmart.site:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=LW0B4oSrkCd3atsq6Lr3M2dDReW8dVtodLsau4qlxWM&security=reality&sid=05a874ff16cfe500&sni=cvetidamam.growmart.site&type=tcp#🐦92@oneclickvpnkeys
-vless://d667b167-9fb1-46b9-a1fc-0893028bc8da@196.196.148.247:443?encryption=none&fp=&pbk=pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8&security=reality&sid=3fa7061ba75a8305&sni=6bab49t.pl4.h1clayd.click&type=tcp#🐦97@oneclickvpnkeys
-vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@gpuger1.inboxlv.app:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM&security=reality&sni=gpuger1.inboxlv.app&type=tcp#🐦40@oneclickvpnkeys
-vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@196.240.125.18:8443?encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=api-v1-6b0eb825.vmagnum.win&type=tcp#🐦38@oneclickvpnkeys
+vless://495c7195-85b8-498a-bf20-2ea9ce9175b5@188.114.98.0:443?path=/fdip#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=snip.edgeoneai.cc.cd&fp=chrome&ech=cloudflare-ech.com+udp://1.1.1.1&type=ws&allowInsecure=0&sni=snip.edgeoneai.cc.cd#@prrofile_purple | ViP ⚡
+vless://71458a61-c75b-4413-9862-e3b02518d16e@u1nl.richforever.ru:443?encryption=none&extra={"xPaddingBytes":"100-300","scMaxBufferedPosts":100,"scMinPostsIntervalMs":"5-10"}&fp=&mode=auto&path=/74a885a9&pbk=tlUotWNpQ12dCxyFSAoLvlWRoM9OP6WYTVYCP7nbaho&security=reality&sid=0469bfccff29138b&sni=u1nl.richforever.ru&type=xhttp#🛜65@oneclickvpnkeys
+vless://ce43f090-5f37-4fce-a14b-aa2652514d6e@79.182.64.156:4443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=tAb95Fv96DmlXGJNYWR77EdX3UdUEgQaYzGzkXq5hGo&security=reality&sni=astrae.qaqulivp.xyz&type=tcp#🛜45@oneclickvpnkeys
+vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.227:8443?alpn=h2&encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=api-v1-6b10251e.vmagnum.win&type=tcp#🛜34@oneclickvpnkeys
