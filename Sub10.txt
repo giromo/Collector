@@ -2,7 +2,6 @@
 #profile-update-interval: 1
 #support-url: https://github.com/giromo/Collector
 #profile-web-page-url: https://github.com/giromo/Collector
-vless://60a2998c-cd85-562e-a3fd-396e4925dd3a@199.232.237.79:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&alpn=h3,h2,http/1.1&encryption=none&insecure=0&host=turboo-server.com&type=ws&allowInsecure=0&sni=turboo-server.com#@Tarkshodeh 🇺🇲
 vless://607f4f6c-2a71-43aa-e047-1ff5b5c23f67@k2.cloud--vpn.site:443?path=/&security=tls&alpn=h2&encryption=none&insecure=0&host=c12.com&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#@configprxy
 vless://60637790-bcdc-4b2e-bdba-1843c5b4ca2f@sam.my.id:2083?alpn=http/1.1,h2,h3&encryption=none&host=&path=/cdn&security=tls&sni=sam.my.id&type=ws#@ange1Vpn
 vless://60637790-bcdc-4b2e-bdba-1843c5b4ca2f@oral.angelmh.cv:8443?alpn=h2,http/1.1&encryption=none&security=tls&type=tcp#@ange1Vpn
@@ -502,3 +501,4 @@ vless://47cac3ca-595a-4175-b77c-494e7b65fb37@p1real5.greewebservices.ir:1270?sec
 vless://47cac3ca-595a-4175-b77c-494e7b65fb37@p1real5.greewebservices.ir:1270?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=none&fp=chrome&type=tcp&sni=play.googleapis.com&sid=9b60d3#@vasl_bashim
 vless://47cac3ca-595a-4175-b77c-494e7b65fb37@p1real5.greewebservices.ir:1270?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=none&fp=chrome&type=tcp&sni=play.googleapis.com&sid=9b60d3#@meliproxyy
 vless://47cac3ca-595a-4175-b77c-494e7b65fb37@p1real5.greewebservices.ir:1270?encryption=none&security=reality&sni=play.googleapis.com&fp=chrome&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&sid=9b60d3&type=tcp&headerType=none#@proxy_online_net
+vless://47cac3ca-595a-4175-b77c-494e7b65fb37@p1real4.greewebservices.ir:1260?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=none&fp=chrome&type=tcp&sni=play.googleapis.com&sid=9b60d3#@vmesskhodam
